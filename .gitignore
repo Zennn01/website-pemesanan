@@ -1,0 +1,25 @@
+# Rust
+/target
+
+# Node and Vite
+/node_modules
+/.vite
+
+# Vite build output and dev server hot file
+/public/build
+/public/hot
+
+# Vite SSR bundle
+/bootstrap/ssr
+
+# Local environment
+.env
+
+# AI / Agents / Documentation (Private)
+AGENTS.md
+AGENT_TASK.md
+PRD.md
+DESIGN.md
+*.log
+.hermes/
+.agy/
